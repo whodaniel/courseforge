@@ -4,13 +4,17 @@
 
 Courseforge is an AI-powered platform that transforms knowledge domains into interactive, workbook-based courses. Born from the [Google AI Ecosystem CookBook](./cook-book/), it generalizes the CookBook's proven structure — chapters, exercises, plans, decisions, checklists, action items, and capstone recipes — into a reusable course generation framework.
 
+**Two modes, one framework:**
+- **Technical mode** — Master skills and technologies (e.g., "Agent Development Mastery")
+- **Reflective mode** — Discover your voice, design your life (e.g., "Discovering Your Voice")
+
 ## What It Does
 
 1. **Analyze** a knowledge domain → produce a structured course outline
 2. **Generate** chapters with content + interactive workbook activities
 3. **Personalize** learning paths based on learner skill level and goals
-4. **Evaluate** learner submissions with AI-powered assessment
-5. **Certify** competency through portfolio review and assessment
+4. **Evaluate** learner submissions with AI-powered assessment (technical) or AI-powered reflection (reflective)
+5. **Certify** competency (technical) or witness transformation (reflective)
 
 ## Architecture
 
@@ -18,49 +22,39 @@ Courseforge is an AI-powered platform that transforms knowledge domains into int
 Course Agent (Router)
 ├── Content Agent — Chapter generation (Gemini 3.1 Pro)
 ├── Exercise Agent — Activity creation + evaluation (Gemini 3.1 Pro)
-├── Tutor Agent — Learner Q&A (Gemini 3.1 Flash)
-├── Assessment Agent — Submission evaluation (Gemini 3.1 Pro)
-├── Visual Agent — Diagrams & illustrations (Imagen 4)
+├── Tutor Agent — Q&A (Flash for tech) / Mirror mentor (Pro for reflective)
+├── Assessment Agent — Rubric scoring (tech) / Pattern reflection (reflective)
+├── Visual Agent — Diagrams (Imagen 4) / Vision boards (Imagen 4)
 └── Course Builder Agent — Outline & planning (Gemini 3.1 Pro)
 ```
 
 Built on **Google Agent Platform** (ADK), with Memory Bank, Agent Runtime, and Agent Gateway.
-
-## Project Structure
-
-```
-courseforge/
-├── README.md                          (this file)
-├── docs/
-│   ├── FRAMEWORK.md                   Structural framework & blueprint
-│   ├── COURSE-TAXONOMY.md             Full layer/classification system
-│   ├── AGENT-ARCHITECTURE.md          Multi-agent system design
-│   └── API-SPEC.md                    REST API specification
-├── cook-book/                         Source CookBook (46 files)
-│   ├── 00-Front-Cover.md
-│   ├── 00-Table-of-Contents.md
-│   ├── Chapter-01 through Chapter-40
-│   └── Appendix-A through Appendix-E
-└── src/                               Application source (to be built)
-    ├── agents/
-    ├── engine/
-    ├── personalization/
-    ├── api/
-    ├── frontend/
-    └── data/
-```
 
 ## Course Layers
 
 | Dimension | Options |
 |---|---|
 | **Format** | Crash Course, Primer, Practitioner, Mastery, Certification |
-| **Audience** | Explorer, Builder, Strategist, Operator, Creative, Leader |
-| **Domain** | 10 groups: AI/ML, Product, Data, Security, CX, Infra, Industry, Creative, DevTools, Business |
-| **Mode** | Self-Paced, Cohort, Workshop, Just-in-Time, Mentored |
-| **Work Type** | Workbook, Portfolio, Lab, Case Study, Prototype, Research, Architecture, Cost Model, Runbook, Exam |
+| **Audience** | Explorer, Builder, Strategist, Operator, Creative, Leader, Seeker, Maker |
+| **Domain** | 16 groups (see below) |
+| **Mode** | Self-Paced, Cohort, Workshop, Just-in-Time, Mentored, Peer Circle |
+| **Work Type** | 18 types: 10 standard + 8 reflective (Reflection, Declaration, Commitment, Integrity Check, Practice Log, Voice Portfolio, Life Design, Rite of Passage) |
 
-Any course is a composite: `Format × Audience × Domain × Mode`
+### Domain Groups
+
+**Technical (G1-G10):** AI/ML Engineering, Product Design, Data & Analytics, Security & Governance, Customer Experience, Infrastructure, Industry Verticals, Creative & Media, Developer Tooling, Business Strategy
+
+**Human Potential (G11-G16):** Self-Discovery & Voice, Career Architecture, Creative Identity, Life Architecture, Relational Intelligence, Meaning & Purpose
+
+### Product Lines
+
+| Line | Domains | Flagship |
+|---|---|---|
+| **TechForge** | G1-G10 | "AI Product Architect" |
+| **VoiceForge** | G11-G13 | "Discovering Your Voice" |
+| **LifeForge** | G14-G16 | "Designing Your Life" |
+
+Any course is a composite: `Format × Audience × Domain × Mode` — **3,840+ unique configurations**
 
 ## Source Material
 
@@ -70,39 +64,13 @@ The `cook-book/` directory contains the **Google AI Ecosystem CookBook (Workbook
 2. **The structural template** for all future courses
 3. **The validation test case** for the platform's generation capabilities
 
-## Getting Started
-
-This project is in the **design & planning phase**. The docs/ directory contains the complete architectural blueprint. Implementation is next.
-
-### Prerequisites (for development)
-- Google Cloud account with Agent Platform access
-- Gemini API key
-- Node.js 20+ / Python 3.11+
-- Docker
-
-### Quick Start (when implemented)
-```bash
-# Clone the repo
-git clone https://github.com/danielgoldberg/courseforge.git
-cd courseforge
-
-# Install dependencies
-npm install
-
-# Configure
-cp config/.env.example config/.env
-# Edit config/.env with your API keys
-
-# Run locally
-npm run dev
-```
-
 ## Documentation
 
-- [Framework & Blueprint](docs/FRAMEWORK.md) — The structural model, components, mechanics, and application architecture
-- [Course Taxonomy](docs/COURSE-TAXONOMY.md) — Format, audience, domain, mode, and work type classifications
+- [Framework & Blueprint](docs/FRAMEWORK.md) — The structural model, dual-mode architecture, components, mechanics, and application design
+- [Course Taxonomy v2](docs/COURSE-TAXONOMY.md) — Format, audience, domain, mode, and work type classifications (including reflective variants)
 - [Agent Architecture](docs/AGENT-ARCHITECTURE.md) — Multi-agent system design and specifications
 - [API Specification](docs/API-SPEC.md) — REST API endpoints and data models
+- [Discovering Your Voice Blueprint](docs/BLUEPRINT-Discovering-Your-Voice.md) — Full course blueprint for the flagship self-discovery course
 
 ## License
 

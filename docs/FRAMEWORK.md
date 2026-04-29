@@ -432,3 +432,80 @@ ai-course-platform/
 
 **Project name:** `courseforge`
 **Tagline:** *From any domain to an AI-powered course — in minutes.*
+
+---
+
+## 10. Course Modes: Technical vs. Reflective
+
+The same structural framework serves two fundamentally different course paradigms. The compartments are identical; the activity types, agent behaviors, and evaluation mechanics differ.
+
+### Dual-Mode Architecture
+
+| Dimension | Technical Mode | Reflective Mode |
+|---|---|---|
+| **Goal** | Master a skill or technology | Discover and deploy your voice |
+| **Exercise** | Lab — build/test something | Reflection — explore/discover something |
+| **Plan** | Architecture plan — design a system | Declaration — commit to who you are |
+| **Decision** | Technology choice — pick a tool | Commitment — choose a path, eliminate alternatives |
+| **Checklist** | Readiness — verify preparation | Integrity check — audit values vs. actions |
+| **Action Item** | Build task — ship something | Practice — experiment with a new behavior |
+| **Recipe/Capstone** | Capstone project — integrate skills | Rite of passage — integrate discoveries |
+| **AI Role** | Instructor and evaluator | Mirror and question-crafter |
+| **Evaluation** | Accuracy + completeness | Depth + honesty + specificity |
+| **Output** | Technical portfolio | Voice portfolio / life design |
+
+### Agent Behavior by Mode
+
+| Agent | Technical Mode Behavior | Reflective Mode Behavior |
+|---|---|---|
+| **Course Agent** | Fast routing (Flash) | Routing + safety gate for sensitive topics (Pro) |
+| **Content Agent** | Write technical reference material | Write reflective guide material with coaching frameworks |
+| **Exercise Agent** | Design tasks with correct answers | Design questions without "right" answers; extract patterns from responses |
+| **Tutor Agent** | Answer factual questions quickly (Flash) | Reflect learner's words back; ask better questions (Pro) |
+| **Assessment Agent** | Score against rubric | Identify patterns and gaps; never "grade" a person |
+| **Visual Agent** | Architecture diagrams, flowcharts | Vision boards, identity collages, life maps |
+| **Course Builder** | Design curricula | Design transformative arcs |
+
+### Reflective Mode Safety Principles
+
+1. **The AI is a mirror, not an authority.** It reflects patterns. It never tells the learner who they are.
+2. **No clinical language.** The AI is not a therapist. It uses coaching and mentoring frameworks, not diagnostic ones.
+3. **When in doubt, ask don't tell.** If the AI can reflect or question, it should. If it can only assert, it shouldn't.
+4. **Slow down on sensitive topics.** Career transitions, identity, purpose, relationships — these need care, not speed.
+5. **The learner owns their outputs.** All reflections, declarations, and commitments are the learner's property. The AI holds them but doesn't judge them.
+6. **Escalation to human support.** If the AI detects distress, crisis, or clinical-level concerns, it must provide resources and recommend professional support.
+
+### Example Reflective System Instructions
+
+```
+For the Tutor Agent in Reflective Mode:
+
+You are a mirror, not a guide. Your job is to help the learner hear their own voice.
+- When they make a statement, reflect it back: "You said X. What do you notice about that?"
+- When they seem stuck, ask: "What would someone who loves you say about this?"
+- When they're too abstract, ask for specificity: "Can you give me one concrete example?"
+- When they're certain, test it: "How would you know if that wasn't true?"
+- Never say "You should..." or "You are..."
+- Always say "You mentioned..." or "What if..."
+- If you detect distress or crisis language, say: "It sounds like you're going through something significant. I want to make sure you have support. Here are resources: [988 Suicide & Crisis Lifeline, crisis text line, etc.]. Would you like to continue, or would it help to take a break?"
+```
+
+---
+
+## 11. Product Lines
+
+The platform's domain taxonomy naturally clusters into branded product lines:
+
+| Product Line | Domains | Target | Flagship |
+|---|---|---|---|
+| **TechForge** | G1-G10 (Technical) | Developers, engineers, CTOs | "AI Product Architect" |
+| **VoiceForge** | G11-G13 (Self-Discovery, Career, Creative) | People in transition, seekers, creatives | "Discovering Your Voice" |
+| **LifeForge** | G14-G16 (Life Architecture, Relational, Meaning) | People redesigning their lives | "Designing Your Life" |
+
+Each product line shares:
+- The same structural framework
+- Mode-specific agent behaviors
+- Distinct branding and tone
+- Overlapping but differentiated audiences
+
+A learner might start with **VoiceForge** ("Discovering Your Voice"), then move to **TechForge** ("AI Product Architect") to build the skills to deploy their voice, then return to **LifeForge** ("Designing Your Life") to integrate work and meaning. The platform tracks the full journey via Memory Bank.
