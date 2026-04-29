@@ -1,0 +1,11 @@
+node_modules/
+.env
+my-workbook/
+*.pyc
+__pycache__/
+.DS_Store
+.next/
+dist/
+build/
+.env.local
+.env.*.local
